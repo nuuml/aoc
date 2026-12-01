@@ -1,0 +1,22 @@
+
+# Rust build artifacts
+target/
+
+# Rust generated files
+**/*.rs.bk
+
+# Environment variables and secrets
+.env
+.env.*
+
+# IDE / editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
