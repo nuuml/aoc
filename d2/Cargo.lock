@@ -7,7 +7,7 @@ name = "common"
 version = "0.1.0"
 
 [[package]]
-name = "d1"
+name = "d2"
 version = "0.1.0"
 dependencies = [
  "common",
