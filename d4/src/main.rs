@@ -2,11 +2,11 @@ use common::read_in;
 
 fn main() {
     let input = read_in("in.txt").expect("failed to read input");
-    println!("Part1: {}", part_1(&input));
-    println!("Part2: {}", part_1(&[input.join("")].to_vec()));
+    println!("Part1: {}", fix_receipts(&input));
+    println!("Part2: {}", fix_receipts(&[input.join("")].to_vec()));
 }
 
-fn part_1(input: &Vec<String>) -> i32 {
+fn fix_receipts(input: &Vec<String>) -> i32 {
     let mut total = 0;
     for line in input {
         total += get_pattern_size(line);
